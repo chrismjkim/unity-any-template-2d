@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/InitiatingScene.unity
+    guid: afd6ff1ccc23cc4419d64248470202dd
+  - enabled: 1
+    path: Assets/Scenes/TitleScene.unity
+    guid: 825dca1042b969f439b1f016f61f4bf1
+  - enabled: 1
+    path: Assets/Scenes/PauseScene.unity
+    guid: 6f7a7b882d7872142825934731528faf
+  - enabled: 1
+    path: Assets/Scenes/SettingsScene.unity
+    guid: dd28751eb117be743b897264435e1f56
+  - enabled: 1
+    path: Assets/Scenes/StageScene.unity
+    guid: 3f3e28e0a64b4694ba2f7cb5591c1b24
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

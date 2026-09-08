@@ -1,0 +1,49 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Build output
+/[Bb]uild/
+/[Bb]uilds/
+
+# IDE and editor settings
+/.vs/
+/.vscode/
+/.idea/
+/.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity-generated metadata for ignored IDE files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crash and diagnostic output
+sysinfo.txt
+crashlytics-build.properties
+UnityEditor_*.png
+
+# Standalone player builds
+*.apk
+*.aab
+*.app
+*.unitypackage
