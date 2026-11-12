@@ -123,7 +123,6 @@ public class AudioManager : MonoBehaviour
         player.pitch = pitch;
         player.clip = clip;
         player.Play();
-        return;
     }
 
     // 특정 게임오브젝트 위치에서 오디오 재생
